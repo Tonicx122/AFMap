@@ -1,9 +1,4 @@
-<h1 align="center">AFMap</h1>
-
-<p align="center">
-  <strong>Learning Prior-Anchored Maintenance and Observation-First Discovery<br>
-  for Action-Factorized HD Map Updating</strong>
-</p>
+<h1 align="center">AFMap: Learning Prior-Anchored Maintenance and Observation-First Discovery for Action-Factorized HD Map Updating</h1>
 
 <p align="center">
   Caoshengzhe Xue, Xianlin Zhang, Mengshi Qi<br>
@@ -12,7 +7,5 @@
 </p>
 
 <!-- arXiv: -->
-
-AFMap updates high-definition maps from multi-camera observations. It decides which existing map elements to keep, modify, or delete and identifies new elements to insert.
 
 **Code will be released here.**
